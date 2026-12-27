@@ -1,0 +1,35 @@
+﻿Step 1 — Created the project folders and initial repository structure.
+Step 2 — Added the project overview, research questions, setup instructions, evaluation protocol, and ethical limitations in README.md.
+Step 3 — Added Python package requirements for data processing, machine learning, and model persistence.
+Step 4 — Added dataset validation and a reproducible training pipeline comparing three classifiers.
+Step 5 — Added prediction utility, saved-artifact conventions, and permutation feature importance output.
+Step 6 — Added a proposal, chapter outline, milestones, and methodological cautions for the final report.
+Step 7 — Inspected the local UCI ARFF dataset and confirmed 11,055 rows, 30 features, and Result labels (-1 phishing, 1 legitimate).
+Step 8 — Updated dataset loading to support ARFF files and convert the UCI label convention to phishing=1, legitimate=0.
+Step 9 — Built a local Flask analysis API that trains a Random Forest from the supplied dataset and accepts URL text without visiting the site.
+Step 10 — Added Flask to project dependencies and created frontend asset folders.
+Step 11 — Created the Verity research dashboard frontend with URL input, dataset facts, methodology cards, responsive result panel, risk meter, and signal explanations.
+Step 12 — Styled the frontend with a responsive dark research-lab visual system, URL analyzer, risk display, model signals, dataset metrics, and mobile layouts.
+Step 13 — Updated README with dataset attribution, launch instructions, label mapping, and limitations of URL-only inference.
+Step 14 — Verified local ARFF loading and class balance; clarified the interface language so heuristic URL checks are not presented as causal model explanations.
+Step 15 — Fixed the Flask app root path so src/data_utils.py and the local UCI dataset resolve from the project folder; verified webapp imports with the full dataset.
+Step 16 — Added CSV upload evaluation using a stratified holdout split with accuracy, macro precision, recall, F1, and confusion matrix.
+Step 17 — Added stratified cross-validation comparison for Random Forest and Logistic Regression, including ROC-AUC and macro metrics.
+Step 19 — Added configurable PDF research report export with dataset statistics, method, source, and limitations.
+Step 18 — Added per-prediction feature perturbation explanations and a user-adjustable phishing threshold in the analysis API.
+Step 20 — Added threshold slider, CSV upload form, cross-validation button, PDF download link, and prediction explanation display to the dashboard.
+Step 21 — Styled the added research controls and result explanation panel for desktop and mobile layout.
+Step 22 — Completed and verified all five requested feature flows: CSV evaluation, cross-validation comparison, per-prediction feature perturbation explanations, adjustable threshold, and downloadable PDF report.
+Step 23 — Corrected the project log and surfaced the CSV evaluation confusion matrix in the dashboard result.
+Step 24 — Added held-out threshold sweep endpoint reporting phishing precision, recall, and F1 across thresholds.
+Step 25 — Added held-out permutation importance endpoint for global feature reliance.
+Step 26 — Added responsive threshold-performance and permutation-importance charts with clear held-out evaluation and non-causal interpretation notes.
+Step 27 — Exported the included UCI ARFF dataset to data/website_features_upload.csv with 30 numeric features and label=1 phishing, label=0 legitimate for the dashboard upload workflow.
+Step 28 — Moved research feature route registration before Flask startup so PDF, model comparison, threshold chart, and feature importance work when launched directly with python webapp.py.
+Step 29 — Verified route registration is executed before the Flask server starts in direct-launch mode.
+Step 30 — Improved CSV upload validation: auto-detects the UCI Result target, converts numeric feature strings, and reports clearer target/feature errors.
+Step 30 — Improved CSV upload validation: auto-detects UCI Result labels, converts numeric feature text safely, and provides clearer input errors.
+Step 31 — Added chart-style model comparison, confusion-matrix heatmap, and dataset class-balance/missingness/feature-distribution overview to the frontend.
+Step 32 — Corrected global permutation importance to fit only on the training split before scoring feature shuffles on held-out data.
+Step 33 — Ran Python syntax checks, JavaScript syntax validation, and Flask endpoint checks for homepage, URL analysis and validation, CSV upload, model comparison, threshold curve, feature importance, dataset overview, and PDF signature; all passed.
+Step 34 — Re-ran Python and JavaScript syntax checks, verified all referenced dashboard controls exist, and rechecked every API route, URL validation, CSV upload, and PDF output; all project checks passed.
