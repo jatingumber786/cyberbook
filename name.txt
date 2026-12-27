@@ -33,3 +33,4 @@ Step 31 — Added chart-style model comparison, confusion-matrix heatmap, and da
 Step 32 — Corrected global permutation importance to fit only on the training split before scoring feature shuffles on held-out data.
 Step 33 — Ran Python syntax checks, JavaScript syntax validation, and Flask endpoint checks for homepage, URL analysis and validation, CSV upload, model comparison, threshold curve, feature importance, dataset overview, and PDF signature; all passed.
 Step 34 — Re-ran Python and JavaScript syntax checks, verified all referenced dashboard controls exist, and rechecked every API route, URL validation, CSV upload, and PDF output; all project checks passed.
+Step 35 — Added Vercel Python framework configuration with Flask entrypoint webapp:app to resolve FLASK_ENTRYPOINT_NOT_FOUND.
